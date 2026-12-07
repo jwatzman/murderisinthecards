@@ -1,5 +1,3 @@
-import React from 'react';
-
 import DieRoll from '#client/DieRoll';
 import GameBoard from '#client/GameBoard';
 import GameMessages from '#client/GameMessages';
